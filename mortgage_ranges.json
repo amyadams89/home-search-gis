@@ -1,17 +1,17 @@
 {
   "series": "MORTGAGE30US",
   "description": "Freddie Mac PMMS 30-year fixed mortgage rate (percent), empirical distribution of the rate 90 days after as_of.",
-  "as_of": "2026-11-05",
-  "current": 7.18,
+  "as_of": "2026-12-03",
+  "current": 7.21,
   "horizon_days": 90,
   "quantiles": {
-    "p05": 6.66,
-    "p10": 6.79,
-    "p25": 6.93,
-    "p50": 7.12,
-    "p75": 7.4,
-    "p90": 7.7,
-    "p95": 7.895
+    "p05": 6.69,
+    "p10": 6.82,
+    "p25": 6.96,
+    "p50": 7.15,
+    "p75": 7.44,
+    "p90": 7.74,
+    "p95": 7.925
   },
   "held_out": {
     "window": [
@@ -20,12 +20,12 @@
     ],
     "origins_scored": 200,
     "n_effective": 56,
-    "coverage_80": 0.795,
+    "coverage_80": 0.785,
     "coverage_80_se": 0.053,
     "coverage_50": 0.565,
     "coverage_50_se": 0.067
   },
   "warnings": [],
-  "generated_on": "2026-11-06",
+  "generated_on": "2026-12-07",
   "generator": "foresight_baseline.py forecast --series MORTGAGE30US --horizon-days 90 --tuned --floor 0"
 }
