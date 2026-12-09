@@ -1,0 +1,23 @@
+name: Repo checks
+
+# Runs on every pull request and on every push to master.
+# Checks: relative Markdown links resolve, no credentials, no data files.
+# The script is plain Python with no dependencies; run it locally with
+#   python .github/scripts/repo_checks.py
+
+on:
+  pull_request:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+jobs:
+  repo-checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run repo checks
+        run: python3 .github/scripts/repo_checks.py
